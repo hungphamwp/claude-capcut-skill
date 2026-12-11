@@ -249,8 +249,8 @@ def main():
     if a.tieu_de:
         s.add_track(TrackType.text, "tieu-de")
         ts = cc.TextSegment(a.tieu_de, Timerange(0, tong_us),
-                            style=TextStyle(size=13, bold=True, color=(1, 1, 1), align=1,
-                                            auto_wrapping=True, max_line_width=0.85),
+                            style=TextStyle(size=11, bold=True, color=(1, 1, 1), align=1,
+                                            auto_wrapping=True, max_line_width=0.95),
                             border=TextBorder(color=(0, 0, 0), width=50),
                             clip_settings=ClipSettings(transform_y=0.72))
         ts.add_animation(TextIntro["放大"], duration="0.4s")
